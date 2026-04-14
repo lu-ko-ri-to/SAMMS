@@ -1,0 +1,12 @@
+Student ID: 676851
+Name: Michael Lukorito
+Course: Applied Computer Technology
+Units and Scores:
+IST 1025B: 88.0 (A)
+APT 1040C: 85.0 (A)
+BUS 1010G: 90.0 (A)
+MTH 1110A: 89.0 (A)
+Average: 88.0
+Attendance: 79.0%
+Fee Balance: 0.0 KES
+Status: GOOD STANDING

@@ -1,0 +1,50 @@
+{
+    "676851": {
+        "name": "Michael Lukorito",
+        "course": "Applied Computer Technology",
+        "grades": [
+            {
+                "unit": "IST 1025B",
+                "score": 88.0
+            },
+            {
+                "unit": "APT 1040C",
+                "score": 85.0
+            },
+            {
+                "unit": "BUS 1010G",
+                "score": 90.0
+            },
+            {
+                "unit": "MTH 1110A",
+                "score": 89.0
+            }
+        ],
+        "attendance": 79.0,
+        "fee_balance": 2000.0
+    },
+    "676852": {
+        "name": "Michael Lukorito",
+        "course": "Software Engineering",
+        "grades": [
+            {
+                "unit": "IST 1025",
+                "score": 89.0
+            },
+            {
+                "unit": "APT 1040",
+                "score": 80.0
+            },
+            {
+                "unit": "MTH 1110",
+                "score": 88.0
+            },
+            {
+                "unit": "BUS 1010",
+                "score": 89.0
+            }
+        ],
+        "attendance": 90.0,
+        "fee_balance": 0.0
+    }
+}

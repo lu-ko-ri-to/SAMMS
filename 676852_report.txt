@@ -1,0 +1,12 @@
+Student ID: 676852
+Name: Michael Lukorito
+Course: Software Engineering
+Units and Scores:
+IST 1025: 89.0 (A)
+APT 1040: 80.0 (B)
+MTH 1110: 88.0 (A)
+BUS 1010: 89.0 (A)
+Average: 86.5
+Attendance: 90.0%
+Fee Balance: 0.0 KES
+Status: GOOD STANDING
